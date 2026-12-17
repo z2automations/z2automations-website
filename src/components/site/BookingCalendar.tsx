@@ -26,7 +26,7 @@ export function BookingCalendar() {
       {src ? (
         <iframe
           src={src}
-          title="Book a free demo call with Z2 Agents"
+          title="Book a free demo call with Z2 Automations"
           loading="lazy"
           className="block h-[800px] w-full rounded-[1.6rem] border-0 bg-card"
         />

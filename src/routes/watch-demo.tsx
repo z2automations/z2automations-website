@@ -17,7 +17,7 @@ export const Route = createFileRoute("/watch-demo")({
   head: () =>
     pageHead(
       "/watch-demo",
-      "Watch the demo — Z2 Agents AI booking agent",
+      "Watch the demo — Z2 Automations AI booking agent",
       "See a Z2 AI agent answer a call, talk like a human and book the appointment.",
     ),
   component: WatchDemo,

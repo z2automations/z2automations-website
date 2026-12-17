@@ -9,7 +9,7 @@ import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/thank-you")({
   head: () =>
-    pageHead("/thank-you", "You're booked — Z2 Agents", "Your Z2 Agents demo call is booked. One quick step before we talk.", {
+    pageHead("/thank-you", "You're booked — Z2 Automations", "Your Z2 Automations demo call is booked. One quick step before we talk.", {
       noindex: true,
     }),
   component: ThankYou,
@@ -50,7 +50,7 @@ function ThankYou() {
               <div className="mt-auto pt-8">
                 <div className="animate-pop rounded-2xl border border-border bg-background p-4 text-sm">
                   <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                    <Mail className="size-3.5" /> Z2 Agents · now
+                    <Mail className="size-3.5" /> Z2 Automations · now
                   </div>
                   <p className="mt-2 flex items-center gap-1.5 font-semibold">
                     <CalendarCheck className="size-4 text-lime-deep" /> Your demo call is booked

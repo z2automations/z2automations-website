@@ -8,7 +8,7 @@ const UPDATED = "November 23, 2026";
 
 export const Route = createFileRoute("/terms-of-service")({
   head: () =>
-    pageHead("/terms-of-service", "Terms of Service — Z2 Agents", "The terms for using Z2 Agents' AI booking agents, website and SMS messages."),
+    pageHead("/terms-of-service", "Terms of Service — Z2 Automations", "The terms for using Z2 Automations' AI booking agents, website and SMS messages."),
   component: Terms,
 });
 
@@ -17,7 +17,7 @@ function Terms() {
     <LegalPage title="Terms of" accent="Service." updated={UPDATED}>
       <LegalSection n={1} title="Our services">
         <p>
-          Z2 Agents sets up AI calling and chat agents, missed-call text-back, calendars and booking, websites and landing
+          Z2 Automations sets up AI calling and chat agents, missed-call text-back, calendars and booking, websites and landing
           pages, CRM, automations and an owner dashboard — as one connected platform.
         </p>
       </LegalSection>
@@ -29,7 +29,7 @@ function Terms() {
         </ul>
       </LegalSection>
       <LegalSection n={3} title="SMS terms">
-        <p>By opting in, you agree to receive texts from Z2 Agents about your request or, if you chose it, occasional marketing.</p>
+        <p>By opting in, you agree to receive texts from Z2 Automations about your request or, if you chose it, occasional marketing.</p>
         <p>{SMS_DISCLOSURE}</p>
         <p>
           See our <Link to="/privacy-policy">Privacy Policy</Link> for how we handle your number.
@@ -37,7 +37,7 @@ function Terms() {
       </LegalSection>
       <LegalSection n={4} title="Limitation of liability">
         <p>
-          Our services are provided "as is". To the extent the law allows, Z2 Agents isn't liable for indirect or consequential
+          Our services are provided "as is". To the extent the law allows, Z2 Automations isn't liable for indirect or consequential
           losses, including lost bookings or revenue.
         </p>
       </LegalSection>

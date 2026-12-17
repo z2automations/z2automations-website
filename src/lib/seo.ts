@@ -1,4 +1,4 @@
-export const SITE_URL = "https://leadcatch-booking-companion.lovable.app";
+export const SITE_URL = "https://z2automations.com";
 
 /** Per-page title, description, social tags and canonical link. */
 export function pageHead(path: string, title: string, description: string, opts: { noindex?: boolean } = {}) {

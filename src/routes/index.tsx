@@ -9,9 +9,9 @@ import { Faq } from "@/components/landing/Faq";
 import { Footer } from "@/components/landing/Footer";
 import { AutoOpenAfter } from "@/components/site/LeadFlow";
 
-const title = "Z2 Agents — AI receptionists that answer every call and book appointments";
+const title = "Z2 Automations — AI receptionists that answer every call and book appointments";
 const description =
-  "Stop losing clients to missed calls. Z2 Agents sets up AI calling and chat agents that talk like humans and book appointments into your Google Calendar 24/7.";
+  "Stop losing clients to missed calls. Z2 Automations sets up AI calling and chat agents that talk like humans and book appointments into your Google Calendar 24/7.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

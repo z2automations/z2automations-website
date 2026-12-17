@@ -7,7 +7,7 @@ export const Route = createFileRoute("/book-demo")({
   head: () =>
     pageHead(
       "/book-demo",
-      "See our AI agent book a call — Z2 Agents",
+      "See our AI agent book a call — Z2 Automations",
       "Watch a Z2 AI agent book a call, then pick a time for your free demo.",
     ),
   component: () => <BookingPage above={<VideoPlaceholder caption="See our AI agent book a call" />} />,

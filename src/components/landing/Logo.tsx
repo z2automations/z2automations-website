@@ -6,7 +6,7 @@ function Inner({ tone }: { tone: "bone" | "claret" }) {
     <>
       <Z2Mark className={`h-8 w-auto ${tone === "bone" ? "text-lime" : "text-claret"}`} />
       <span>
-        Z2 <span className="text-serif-accent font-normal">Agents</span>
+        Z2 <span className="text-serif-accent font-normal">Automations</span>
       </span>
     </>
   );
@@ -17,13 +17,13 @@ export function Logo({ tone = "bone", onHome = true }: { tone?: "bone" | "claret
   const cls = `flex items-center gap-2 font-display text-xl font-bold ${tone === "bone" ? "text-bone" : "text-claret"}`;
   if (onHome) {
     return (
-      <a href="#top" className={cls} aria-label="Z2 Agents, back to top">
+      <a href="#top" className={cls} aria-label="Z2 Automations, back to top">
         <Inner tone={tone} />
       </a>
     );
   }
   return (
-    <Link to="/" className={cls} aria-label="Z2 Agents home">
+    <Link to="/" className={cls} aria-label="Z2 Automations home">
       <Inner tone={tone} />
     </Link>
   );

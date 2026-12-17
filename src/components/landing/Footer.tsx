@@ -23,7 +23,7 @@ export function Footer({ onHome = true }: { onHome?: boolean }) {
         </nav>
       </div>
       <p className="mx-auto mt-6 max-w-6xl px-5 text-center text-sm text-muted-foreground sm:text-left">
-        © {new Date().getFullYear()} Z2 Agents. More bookings, on autopilot.
+        © {new Date().getFullYear()} Z2 Automations. More bookings, on autopilot.
       </p>
     </footer>
   );

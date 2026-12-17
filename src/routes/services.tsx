@@ -9,7 +9,7 @@ export const Route = createFileRoute("/services")({
   head: () =>
     pageHead(
       "/services",
-      "Services — one connected AI booking platform | Z2 Agents",
+      "Services — one connected AI booking platform | Z2 Automations",
       "AI calling, missed-call text-back, AI chat, calendar, website, CRM, automations and dashboard — one platform, one login.",
     ),
   component: Services,

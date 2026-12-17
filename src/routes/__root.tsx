@@ -82,10 +82,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Z2 Agents — AI booking agents for service businesses" },
+      { title: "Z2 Automations — AI booking agents for service businesses" },
       { name: "description", content: "AI calling and chat agents that answer every call and book appointments 24/7." },
-      { name: "author", content: "Z2 Agents" },
-      { property: "og:title", content: "Z2 Agents — AI booking agents for service businesses" },
+      { name: "author", content: "Z2 Automations" },
+      { property: "og:title", content: "Z2 Automations — AI booking agents for service businesses" },
       { property: "og:description", content: "AI calling and chat agents that answer every call and book appointments 24/7." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

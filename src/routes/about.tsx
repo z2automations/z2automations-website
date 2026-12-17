@@ -16,8 +16,8 @@ export const Route = createFileRoute("/about")({
   head: () =>
     pageHead(
       "/about",
-      "About Z2 Agents — AI booking agents for service businesses",
-      "Z2 Agents sets up AI agents that answer calls and chats and book appointments for salons, clinics, spas and contractors.",
+      "About Z2 Automations — AI booking agents for service businesses",
+      "Z2 Automations sets up AI agents that answer calls and chats and book appointments for salons, clinics, spas and contractors.",
     ),
   component: About,
 });
@@ -26,7 +26,7 @@ function About() {
   return (
     <PageShell>
       <PageHero
-        eyebrow="About Z2 Agents"
+        eyebrow="About Z2 Automations"
         title="You're busy."
         accent="We pick up."
         line="AI agents that answer and book for appointment-based businesses."

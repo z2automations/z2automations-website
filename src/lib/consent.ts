@@ -6,12 +6,12 @@ import { z } from "zod";
  */
 export const CONSENT_TEXT = {
   lead: {
-    sms: "Text me about my booking from Z2 Agents.",
-    marketing: "Send me occasional offers from Z2 Agents.",
+    sms: "Text me about my booking from Z2 Automations.",
+    marketing: "Send me occasional offers from Z2 Automations.",
   },
   contact: {
-    sms: "I agree to receive SMS updates from Z2 Agents about my request.",
-    marketing: "I agree to receive occasional marketing messages from Z2 Agents.",
+    sms: "I agree to receive SMS updates from Z2 Automations about my request.",
+    marketing: "I agree to receive occasional marketing messages from Z2 Automations.",
   },
 } as const;
 

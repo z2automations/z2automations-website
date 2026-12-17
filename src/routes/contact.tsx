@@ -16,7 +16,7 @@ import { CONSENT_TEXT } from "@/lib/consent";
 import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/contact")({
-  head: () => pageHead("/contact", "Contact Z2 Agents", "Questions about AI booking agents? Send Z2 Agents a message."),
+  head: () => pageHead("/contact", "Contact Z2 Automations", "Questions about AI booking agents? Send Z2 Automations a message."),
   component: Contact,
 });
 

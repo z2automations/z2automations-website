@@ -8,7 +8,7 @@ const UPDATED = "November 23, 2026";
 
 export const Route = createFileRoute("/privacy-policy")({
   head: () =>
-    pageHead("/privacy-policy", "Privacy Policy — Z2 Agents", "How Z2 Agents collects, uses and protects your name, email and phone number, and how SMS consent works."),
+    pageHead("/privacy-policy", "Privacy Policy — Z2 Automations", "How Z2 Automations collects, uses and protects your name, email and phone number, and how SMS consent works."),
   component: Privacy,
 });
 
@@ -72,7 +72,7 @@ function Privacy() {
       </LegalSection>
       <LegalSection n={7} title="Contact us">
         <p>
-          Z2 Agents · {ADDRESS} · <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+          Z2 Automations · {ADDRESS} · <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
         </p>
         <p>
           See also our <Link to="/terms-of-service">Terms of Service</Link>.
