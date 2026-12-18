@@ -4,7 +4,7 @@ import { Reveal } from "./Reveal";
 const faqs = [
   { q: "Does it really sound human?", a: "Yes. It speaks naturally, understands interruptions and is trained on your services, prices and FAQs." },
   { q: "Will it work with my calendar?", a: "It connects to Google Calendar, so every booking shows up instantly — no double bookings." },
-  { q: "How fast can I go live?", a: "Most businesses are live within 7 days. We set up everything for you." },
+  { q: "How fast can I go live?", a: "Most businesses are live within 2 weeks. We set up everything for you." },
   { q: "What if a caller needs a real person?", a: "The agent can transfer the call or take a message and text you right away." },
 ];
 
