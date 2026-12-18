@@ -2,8 +2,8 @@ import { z } from "zod";
 import { pageField } from "./consent";
 
 /** Public contact details. Leave CONTACT_PHONE empty to hide the phone card. */
-export const CONTACT_EMAIL = "z2agents.official@gmail.com";
-export const CONTACT_PHONE = "";
+export const CONTACT_EMAIL = "z2automationsllc@gmail.com";
+export const CONTACT_PHONE = "+1 (406) 536-5724";
 
 /** Required carrier disclosure shown under each SMS consent box. */
 export const SMS_DISCLOSURE =

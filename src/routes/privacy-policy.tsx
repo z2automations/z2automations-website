@@ -3,7 +3,7 @@ import { LegalPage, LegalSection } from "@/components/site/LegalPage";
 import { CONTACT_EMAIL, SMS_DISCLOSURE } from "@/lib/contact";
 import { pageHead } from "@/lib/seo";
 
-const ADDRESS = "Karachi, Pakistan";
+const ADDRESS = "1001 S. Main St. STE 500, Kalispell, MT 59901";
 const UPDATED = "November 23, 2026";
 
 export const Route = createFileRoute("/privacy-policy")({
