@@ -1,6 +1,6 @@
 # Leadcatch Booking Companion
 
-Build a modern, conversion-focused landing page for Z2 Agents, an agency that sets up AI booking agents for service businesses (salons, clinics, spas, contractors, any business that takes appointments).
+Build a modern, conversion-focused landing page for Z2 Automations, an agency that sets up AI booking agents for service businesses (salons, clinics, spas, contractors, any business that takes appointments).
 
 Core idea: we give a conversational ai agent that talks like a human and accepts calls and books appointments. so if you are busy and your apoointments are being done on calls but u are busy and u dont have tume to pick up calls then those missed calls are potenital clients lost in under a few seconds. thats how we give more bookings and appointments without spending more money on ads or hiring more staff> and on top of that we give you yur personal calenders that is connected to your google calender so that you just glance at your portal and see your appointments booked automatically. 
 and we give them their own websites or landing pages fully hosted with talking agent so that if they have to cater cleints via chatting we have got them covered. Another one integrated in thier website so if a user wants help it can directly ask their own persnalised an =d trained AI Agent. Like we have got business from every aspect to maximise the growth 
