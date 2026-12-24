@@ -184,7 +184,7 @@ function LeadDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (v: b
           {busy ? "One moment…" : "Continue to pick a time"} <ArrowRight />
         </Button>
         <p className="text-center text-xs text-muted-foreground">
-          You'll speak with Muhammad Huzaifah Ahmed, the founder, not a sales rep.
+          You'll speak with Muhammad Huzaifah, our Automations Lead, not a sales rep.
         </p>
       </form>
     </Z2Dialog>

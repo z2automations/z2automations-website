@@ -24,7 +24,7 @@ function BookingNotes() {
       </p>
       <p className="flex items-center gap-2.5 px-1 text-bone/70">
         <UserRound className="size-4 shrink-0 text-lime" />
-        You'll speak with Muhammad Huzaifah Ahmed, the founder, not a sales rep.
+        You'll speak with Muhammad Huzaifah, our Automations Lead, not a sales rep.
       </p>
     </div>
   );
