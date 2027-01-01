@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarCheck, MessageCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { DemoVideo } from "@/components/site/DemoVideo";
 import { Reveal } from "@/components/landing/Reveal";
 import { PageHero } from "@/components/site/PageHero";
 import { PageShell } from "@/components/site/PageShell";
@@ -29,15 +30,7 @@ function WatchDemo() {
       <section className="py-16 md:py-24">
         <div className="mx-auto max-w-5xl px-5">
           <Reveal>
-            <video
-              className="aspect-video w-full rounded-[2rem] bg-claret-deep shadow-lift"
-              src="/demo-call.mp4"
-              poster="/demo-call-poster.jpg"
-              controls
-              playsInline
-              preload="metadata"
-              aria-label="Demo call: our AI voice agent books an appointment"
-            />
+            <DemoVideo />
           </Reveal>
           <div className="mt-6 grid gap-4 md:grid-cols-3">
             {points.map(({ icon: Icon, title, sub }, i) => (
