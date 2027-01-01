@@ -2,29 +2,30 @@ import { useEffect, useState, type ReactNode } from "react";
 import { AlertTriangle, CalendarClock, UserRound } from "lucide-react";
 import { Reveal } from "@/components/landing/Reveal";
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import { BenefitList } from "./BenefitList";
 import { BookingCalendar } from "./BookingCalendar";
 import { Z2Dialog } from "./LeadFlow";
 import { PageShell } from "./PageShell";
 
-/** The "real person, limited slots" notes shown beside the calendar. */
+/** The "real person, limited slots" notes: above the calendar on phones, below it from sm up. */
 function BookingNotes() {
   return (
-    <div className="space-y-3 text-sm">
+    <div className="space-y-3 text-sm sm:grid sm:grid-cols-3 sm:gap-3 sm:space-y-0">
       <p className="flex items-start gap-2.5 rounded-2xl border border-danger/40 bg-danger/15 px-4 py-3 text-bone">
         <AlertTriangle className="mt-0.5 size-4 shrink-0 text-[#FF9C8F]" />
         <span>
-          <strong className="font-semibold">This is a real call with a real person.</strong> Can't make it? Please reschedule
-          so someone else can have the slot.
+          <strong className="font-semibold">This is a real call with a real person.</strong> Can't
+          make it? Please reschedule so someone else can have the slot.
         </span>
       </p>
       <p className="flex items-start gap-2.5 rounded-2xl border border-[#F5B83D]/40 bg-[#F5B83D]/15 px-4 py-3 text-[#FFE2A3]">
         <CalendarClock className="mt-0.5 size-4 shrink-0" />
         <span>No times showing? This week is full. Check next week.</span>
       </p>
-      <p className="flex items-center gap-2.5 px-1 text-bone/70">
-        <UserRound className="size-4 shrink-0 text-lime" />
-        You'll speak with Muhammad Huzaifah, our Automations Lead, not a sales rep.
+      <p className="flex items-center gap-2.5 px-1 text-bone/70 sm:items-start sm:rounded-2xl sm:border sm:border-bone/15 sm:px-4 sm:py-3">
+        <UserRound className="size-4 shrink-0 text-lime sm:mt-0.5" />
+        <span>You'll speak with Muhammad Huzaifah, our Automations Lead, not a sales rep.</span>
       </p>
     </div>
   );
@@ -119,7 +120,9 @@ function ExitIntent() {
         className="mt-6 w-full"
         onClick={() => {
           setOpen(false);
-          document.getElementById("calendar")?.scrollIntoView({ behavior: "smooth", block: "start" });
+          document
+            .getElementById("calendar")
+            ?.scrollIntoView({ behavior: "smooth", block: "start" });
         }}
       >
         Pick my time
@@ -133,34 +136,42 @@ export function BookingPage({ above }: { above?: ReactNode }) {
   return (
     <PageShell>
       <section className="grain relative overflow-hidden bg-hero text-bone">
-        <div className="relative mx-auto grid max-w-6xl gap-8 px-5 pb-16 pt-28 md:pb-24 md:pt-40 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
-          <div className="lg:sticky lg:top-32 lg:self-start">
-            <div className="max-w-sm animate-rise">
-              <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-[0.15em] text-bone/60">
-                <span>Step 2 of 2 · Last step</span>
-                <span>100%</span>
+        {/* DOM order is the phone order; from sm up the notes move below the calendar. */}
+        <div className="relative mx-auto flex max-w-6xl flex-col px-5 pb-16 pt-28 md:pb-24 md:pt-32">
+          <div className="order-1 lg:flex lg:items-end lg:justify-between lg:gap-8">
+            <div>
+              <div className="max-w-sm animate-rise">
+                <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-[0.15em] text-bone/60">
+                  <span>Step 2 of 2 · Last step</span>
+                  <span>100%</span>
+                </div>
+                <div className="mt-2 h-2 overflow-hidden rounded-full bg-bone/10">
+                  <div className="z2-progress h-full w-full origin-left rounded-full bg-lime" />
+                </div>
               </div>
-              <div className="mt-2 h-2 overflow-hidden rounded-full bg-bone/10">
-                <div className="z2-progress h-full w-full origin-left rounded-full bg-lime" />
-              </div>
+              <h1 className="mt-8 animate-rise text-4xl font-bold leading-[0.95] [animation-delay:80ms] md:text-6xl">
+                Pick your time <span className="text-serif-accent text-lime">below.</span>
+              </h1>
+              <p className="mt-5 max-w-sm animate-rise text-lg text-bone/70 [animation-delay:160ms]">
+                See it book a real call, live.
+              </p>
             </div>
-            <h1 className="mt-8 animate-rise text-4xl font-bold leading-[0.95] [animation-delay:80ms] md:text-6xl">
-              Pick your time <span className="text-serif-accent text-lime">below.</span>
-            </h1>
-            <p className="mt-5 max-w-sm animate-rise text-lg text-bone/70 [animation-delay:160ms]">See it book a real call, live.</p>
-            <div className="mt-8 animate-rise [animation-delay:240ms]">
-              <BenefitList />
-            </div>
-            <div className="mt-8 max-w-md animate-rise [animation-delay:320ms]">
-              <BookingNotes />
+            <div className="mt-8 animate-rise [animation-delay:240ms] lg:mt-0 lg:pb-0.5">
+              <BenefitList className="lg:flex lg:gap-6 lg:space-y-0" />
             </div>
           </div>
-          <div className="space-y-6">
-            {above && <Reveal>{above}</Reveal>}
-            <Reveal delay={150}>
-              <BookingCalendar />
+          <div className="order-2 mt-8 max-w-md animate-rise [animation-delay:320ms] sm:order-4 sm:mt-6 sm:max-w-none">
+            <BookingNotes />
+          </div>
+          {above && (
+            <Reveal className="order-3 mt-8 sm:order-2 lg:mx-auto lg:w-full lg:max-w-3xl">
+              {above}
             </Reveal>
-          </div>
+          )}
+          {/* Between 1024 and 1056px the card widens a little so GHL still gets room for its 3 columns. */}
+          <Reveal delay={150} className={cn("order-4 sm:order-3", above ? "mt-6" : "mt-8")}>
+            <BookingCalendar className="lg:max-[1056px]:-mx-3 lg:max-[1056px]:p-0" />
+          </Reveal>
         </div>
       </section>
       <ExitIntent />
