@@ -1,7 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { Volume2 } from "lucide-react";
 
-/** Demo call video. Starts by itself; with sound if the browser allows it, otherwise muted. */
+/**
+ * Demo call video: portrait cut on phones, 16:9 elsewhere. Starts by itself;
+ * with sound if the browser allows it, otherwise muted.
+ */
 export function DemoVideo() {
   const ref = useRef<HTMLVideoElement>(null);
   const [muted, setMuted] = useState(false);
@@ -9,6 +12,12 @@ export function DemoVideo() {
   useEffect(() => {
     const video = ref.current;
     if (!video) return;
+    // Chosen here, not in the markup, so only one of the two files is downloaded.
+    const file = window.matchMedia?.("(max-width: 767px)").matches
+      ? "/demo-call-portrait"
+      : "/demo-call";
+    video.poster = `${file}-poster.jpg`;
+    video.src = `${file}.mp4`;
     video.play()?.catch(() => {
       video.muted = true;
       setMuted(true);
@@ -25,12 +34,10 @@ export function DemoVideo() {
   }
 
   return (
-    <div className="relative">
+    <div className="relative mx-auto max-w-sm md:max-w-none">
       <video
         ref={ref}
-        className="aspect-video w-full rounded-[2rem] bg-claret-deep shadow-lift"
-        src="/demo-call.mp4"
-        poster="/demo-call-poster.jpg"
+        className="aspect-[9/16] w-full rounded-[2rem] bg-claret-deep shadow-lift md:aspect-video"
         controls
         playsInline
         preload="auto"

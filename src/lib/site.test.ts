@@ -12,9 +12,9 @@ describe("monthlyLeak", () => {
 
 describe("BOOKING_URL", () => {
   it("points at the current GHL calendar", () => {
-    expect(BOOKING_URL).toBe("https://api.leadconnectorhq.com/widget/booking/QZ3JU9yCIqPT8BRYkdkf");
+    expect(BOOKING_URL).toBe("https://api.leadconnectorhq.com/widget/booking/OCKcSUAOfFQDvnmTOvcU");
   });
   it("does not point at the retired calendar", () => {
-    expect(BOOKING_URL).not.toContain("GOJemuzY7aZmFSDO7HSI");
+    expect(BOOKING_URL).not.toMatch(/GOJemuzY7aZmFSDO7HSI|QZ3JU9yCIqPT8BRYkdkf/);
   });
 });

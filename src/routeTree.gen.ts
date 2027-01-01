@@ -18,6 +18,7 @@ import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as TermsOfServiceRouteImport } from './routes/terms-of-service'
 import { Route as ThankYouRouteImport } from './routes/thank-you'
+import { Route as WalkthroughRouteImport } from './routes/walkthrough'
 import { Route as WatchDemoRouteImport } from './routes/watch-demo'
 
 const IndexRoute = IndexRouteImport.update({
@@ -65,6 +66,11 @@ const ThankYouRoute = ThankYouRouteImport.update({
   path: '/thank-you',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WalkthroughRoute = WalkthroughRouteImport.update({
+  id: '/walkthrough',
+  path: '/walkthrough',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WatchDemoRoute = WatchDemoRouteImport.update({
   id: '/watch-demo',
   path: '/watch-demo',
@@ -81,6 +87,7 @@ export interface FileRoutesByFullPath {
   '/services': typeof ServicesRoute
   '/terms-of-service': typeof TermsOfServiceRoute
   '/thank-you': typeof ThankYouRoute
+  '/walkthrough': typeof WalkthroughRoute
   '/watch-demo': typeof WatchDemoRoute
 }
 export interface FileRoutesByTo {
@@ -93,6 +100,7 @@ export interface FileRoutesByTo {
   '/services': typeof ServicesRoute
   '/terms-of-service': typeof TermsOfServiceRoute
   '/thank-you': typeof ThankYouRoute
+  '/walkthrough': typeof WalkthroughRoute
   '/watch-demo': typeof WatchDemoRoute
 }
 export interface FileRoutesById {
@@ -106,6 +114,7 @@ export interface FileRoutesById {
   '/services': typeof ServicesRoute
   '/terms-of-service': typeof TermsOfServiceRoute
   '/thank-you': typeof ThankYouRoute
+  '/walkthrough': typeof WalkthroughRoute
   '/watch-demo': typeof WatchDemoRoute
 }
 export interface FileRouteTypes {
@@ -120,6 +129,7 @@ export interface FileRouteTypes {
     | '/services'
     | '/terms-of-service'
     | '/thank-you'
+    | '/walkthrough'
     | '/watch-demo'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -132,6 +142,7 @@ export interface FileRouteTypes {
     | '/services'
     | '/terms-of-service'
     | '/thank-you'
+    | '/walkthrough'
     | '/watch-demo'
   id:
     | '__root__'
@@ -144,6 +155,7 @@ export interface FileRouteTypes {
     | '/services'
     | '/terms-of-service'
     | '/thank-you'
+    | '/walkthrough'
     | '/watch-demo'
   fileRoutesById: FileRoutesById
 }
@@ -157,6 +169,7 @@ export interface RootRouteChildren {
   ServicesRoute: typeof ServicesRoute
   TermsOfServiceRoute: typeof TermsOfServiceRoute
   ThankYouRoute: typeof ThankYouRoute
+  WalkthroughRoute: typeof WalkthroughRoute
   WatchDemoRoute: typeof WatchDemoRoute
 }
 
@@ -225,6 +238,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThankYouRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/walkthrough': {
+      id: '/walkthrough'
+      path: '/walkthrough'
+      fullPath: '/walkthrough'
+      preLoaderRoute: typeof WalkthroughRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/watch-demo': {
       id: '/watch-demo'
       path: '/watch-demo'
@@ -245,6 +265,7 @@ const rootRouteChildren: RootRouteChildren = {
   ServicesRoute: ServicesRoute,
   TermsOfServiceRoute: TermsOfServiceRoute,
   ThankYouRoute: ThankYouRoute,
+  WalkthroughRoute: WalkthroughRoute,
   WatchDemoRoute: WatchDemoRoute,
 }
 export const routeTree = rootRouteImport
