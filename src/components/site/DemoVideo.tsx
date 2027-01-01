@@ -48,7 +48,7 @@ export function DemoVideo() {
         <button
           type="button"
           onClick={unmute}
-          className="absolute right-4 top-4 flex items-center gap-2 rounded-full bg-lime px-4 py-2 text-sm font-semibold text-claret-deep shadow-glow"
+          className="absolute right-4 top-[12%] flex items-center gap-2 rounded-full bg-lime px-4 py-2 text-sm font-semibold text-claret-deep shadow-glow md:top-4"
         >
           <Volume2 className="size-4" /> Tap for sound
         </button>
