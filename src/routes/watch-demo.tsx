@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/landing/Reveal";
 import { PageHero } from "@/components/site/PageHero";
 import { PageShell } from "@/components/site/PageShell";
-import { VideoPlaceholder } from "@/components/site/VideoPlaceholder";
 import { pageHead } from "@/lib/seo";
 
 const points = [
@@ -30,7 +29,15 @@ function WatchDemo() {
       <section className="py-16 md:py-24">
         <div className="mx-auto max-w-5xl px-5">
           <Reveal>
-            <VideoPlaceholder caption="See our AI agent book a call" />
+            <video
+              className="aspect-video w-full rounded-[2rem] bg-claret-deep shadow-lift"
+              src="/demo-call.mp4"
+              poster="/demo-call-poster.jpg"
+              controls
+              playsInline
+              preload="metadata"
+              aria-label="Demo call: our AI voice agent books an appointment"
+            />
           </Reveal>
           <div className="mt-6 grid gap-4 md:grid-cols-3">
             {points.map(({ icon: Icon, title, sub }, i) => (
